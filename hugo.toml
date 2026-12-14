@@ -44,8 +44,8 @@ disablePathToLower = true
   home = ["HTML", "RSS", "llms", "llmsfull"]
 
 [params]
-defaultVersion = "5.0"  # Version par défaut
-defaultVersionPath = "v5.0"  # Version par défaut
+defaultVersion = "5.1"  # Version par défaut
+defaultVersionPath = "v5.1"  # Version par défaut
 
 [[params.versions]]
   version = "5.1"
