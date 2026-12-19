@@ -48,6 +48,10 @@ defaultVersion = "5.0"  # Version par défaut
 defaultVersionPath = "v5.0"  # Version par défaut
 
 [[params.versions]]
+  version = "5.1"
+  path = "v5.1"
+
+[[params.versions]]
   version = "5.0"
   path = "v5.0"
 
